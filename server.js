@@ -25,13 +25,9 @@ app.post('/salvarMes', (req, res) => {
   const { userId, mes, salary, meta } = req.body;
 
   db.run(
-    INSERT INTO gastos (userId, mes, salary, meta) VALUES (?, ?, ?, ?),
-    [userId, mes, salary, meta],
-    (err) => {
-      if (err) return res.status(500).send(err);
-      res.send({ ok: true });
-    }
-  );
+  "INSERT INTO gastos (userId, mes, salary, meta) VALUES (?, ?, ?, ?)",
+  [userId, mes, salary, meta]
+);
 });
 
 app.get('/mes/:userId/:mes', (req, res) => {
