@@ -1,15 +1,14 @@
 {
   "name": "controle-gastos-api",
   "version": "1.0.0",
-  "description": "API de controle de gastos",
-  "main": "server.js",
+  "main": "servidor.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node servidor.js"
   },
   "dependencies": {
-    "body-parser": "^1.20.2",
-    "cors": "^2.8.5",
     "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
     "sqlite3": "^5.1.6"
   }
 }
