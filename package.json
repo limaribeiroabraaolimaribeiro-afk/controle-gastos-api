@@ -1,6 +1,7 @@
 {
   "name": "controle-gastos-api",
   "version": "1.0.0",
+  "description": "API de controle de gastos",
   "main": "servidor.js",
   "scripts": {
     "start": "node servidor.js"
